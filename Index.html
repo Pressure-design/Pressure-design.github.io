@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The personal portfolio of Kabelo Tladi — marketing, coordination, creative projects and Pressure Skate Park.">
+<meta name="theme-color" content="#101010">
+<title>Kabelo Tladi | Personal Portfolio</title>
+<style>
+:root{--bg:#101010;--panel:#191919;--ink:#f4f1eb;--muted:#aaa69f;--line:#343434;--accent:#d5ff3f;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#101010eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:900;letter-spacing:-1px;font-size:20px}.logo span{color:var(--accent)}
+nav{display:flex;gap:25px;font-size:13px;color:var(--muted)}nav a:hover,.textlink:hover{color:var(--accent)}
+.hero{padding:110px 0 100px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero:after{content:"PRESSURE";position:absolute;right:-45px;bottom:-65px;font-size:clamp(100px,20vw,260px);font-weight:950;letter-spacing:-.09em;color:#ffffff08;pointer-events:none}
+.kicker{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+h1{font-size:clamp(54px,9vw,112px);line-height:.94;letter-spacing:-.075em;margin:24px 0;max-width:900px}
+h1 span{color:var(--accent)}.intro{max-width:620px;color:#c4c0b8;font-size:18px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-block;padding:13px 19px;border:1px solid var(--accent);font-weight:800;font-size:13px}.btn.primary{background:var(--accent);color:#111}.btn:hover{transform:translateY(-2px)}
+section{padding:86px 0;border-bottom:1px solid var(--line)}.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:800}
+h2{font-size:clamp(34px,5vw,58px);line-height:1.02;letter-spacing:-.055em;margin:13px 0 28px}
+.lead{font-size:18px;color:#c4c0b8;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:34px}
+.card{background:var(--panel);border:1px solid var(--line);padding:27px;min-height:190px}.card h3{font-size:22px;margin:0 0 10px;letter-spacing:-.03em}.card p{margin:0;color:var(--muted)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.tag{border:1px solid #484848;padding:5px 9px;font-size:11px;color:#c5c1b9}
+.project{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;margin-top:38px}.project+.project{border-top:1px solid var(--line);padding-top:38px}
+.project-mark{background:linear-gradient(145deg,#252525,#141414);border:1px solid var(--line);min-height:240px;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px}
+.marktype{font-size:clamp(34px,6vw,68px);font-weight:950;letter-spacing:-.09em;line-height:.9}.marktype small{display:block;font-size:12px;letter-spacing:.3em;color:var(--accent);margin-top:14px}
+.project h3{font-size:30px;letter-spacing:-.05em;margin:0 0 12px}.project p{color:var(--muted)}
+.spec{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}.spec div{border-top:1px solid var(--line);padding-top:10px;color:#c4c0b8;font-size:13px}.spec b{display:block;color:var(--ink);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.timeline{display:grid;grid-template-columns:160px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}.timeline time{color:var(--accent);font-weight:800;font-size:13px}.timeline h3{margin:0 0 5px}.timeline p{margin:0;color:var(--muted)}
+.contact{background:var(--accent);color:#111;padding:62px 0}.contact .eyebrow{color:#333}.contact h2{max-width:700px}.contact a{font-weight:900;text-decoration:underline;text-underline-offset:4px}
+footer{padding:25px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:720px){nav{gap:12px;font-size:11px}.nav{height:auto;min-height:68px}.hero{padding:80px 0}.grid,.project{grid-template-columns:1fr}.timeline{grid-template-columns:1fr;gap:4px}section{padding:65px 0}}
+@media(max-width:460px){.wrap{width:min(var(--max),calc(100% - 30px))}nav a:nth-child(2){display:none}.intro{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#home">KABELO<span>.</span></a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="kicker">Creative professional · Entrepreneurial projects · South Africa</div>
+<h1>KABELO<br><span>TLADI.</span></h1>
+<p class="intro">I work across marketing, coordination and creative projects. I’m interested in building ideas into real opportunities — from community sport initiatives to product design.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+</div></section>
+<section id="about"><div class="wrap">
+<div class="eyebrow">01 / About</div><h2>Ideas need people<br>who make things happen.</h2>
+<p class="lead">I am a marketing and coordination professional with more than five years of experience in the creative industry, including marketing and health-related coordination. My work has involved promoting events and services, building awareness, coordinating activities and collaborating with teams.</p>
+<div class="grid">
+<article class="card"><h3>Marketing & awareness</h3><p>Developing and implementing marketing strategies, promoting organisational activities and helping audiences connect with services and events.</p></article>
+<article class="card"><h3>Coordination & delivery</h3><p>Organising schedules and events, liaising across departments, maintaining records and supporting teams with practical administration.</p></article>
+<article class="card"><h3>Leadership & creativity</h3><p>Bringing leadership, creativity, negotiation and problem-solving to projects and organisational goals.</p></article>
+<article class="card"><h3>Community focus</h3><p>Interested in sport, youth development, skills development and creating opportunities through practical community initiatives.</p></article>
+</div>
+<div class="tags"><span class="tag">Management</span><span class="tag">Digital marketing</span><span class="tag">Event coordination</span><span class="tag">Leadership</span><span class="tag">Negotiation</span><span class="tag">Critical thinking</span><span class="tag">English</span><span class="tag">Afrikaans</span></div>
+</div></section>
+<section id="work"><div class="wrap"><div class="eyebrow">02 / Experience</div><h2>Professional background</h2>
+<div class="timeline"><time>2020–2026</time><div><h3>Marketing Manager — Phuthuloha Feel Free Org.</h3><p>Developed and implemented marketing strategies to promote events and services, created awareness, collaborated with team members and other departments, and supported organisational goals.</p></div></div>
+<div class="timeline"><time>2020–2022</time><div><h3>Coordination / Administrative Support</h3><p>Managed schedules, coordinated events, liaised with multiple departments, handled administrative tasks and maintained records.</p></div></div>
+<div class="timeline"><time>Education</time><div><h3>Suncrest High School</h3><p>National Senior Certificate · 2019–2020</p><br><h3>Health Department</h3><p>Management Certification · 2022–2026 (as listed in supplied CV)</p></div></div>
+</div></section>
+<section id="projects"><div class="wrap"><div class="eyebrow">03 / Projects & ventures</div><h2>Building beyond the idea.</h2>
+<div class="project"><div class="project-mark"><div class="marktype">PRESSURE<br>SKATE PARK<small>SPORT · COMMUNITY · OPPORTUNITY</small></div></div><div><h3>Pressure Skate Park (Pty) Ltd</h3><p>A skate-park initiative presented in the supplied 2023/24 business proposal. Its strategic direction focuses on developing skating facilities, creating employment, supporting small and micro businesses, and expanding sport and recreation opportunities in the Vaal communities.</p><p>The proposal identifies recreation, sport development, school sport, sport infrastructure and major sporting events as guiding pillars. It also highlights school talent scouting, learner skills, disability participation and women’s empowerment.</p><div class="tags"><span class="tag">Skateboarding</span><span class="tag">Youth development</span><span class="tag">Sport infrastructure</span><span class="tag">Vaal communities</span></div></div></div>
+<div class="project"><div class="project-mark"><div class="marktype">PRESSURE<br>VULC<small>2023/24 · SNEAKER DESIGN</small></div></div><div><h3>Pressure Vulc — Sneaker concept</h3><p>A sneaker design documented in the supplied technical pack. The design combines golden-brown real suede panels with caramel/dark-brown genuine leather details, black lining and branding, gold metallic eyelets and a white rubber midsole.</p><div class="spec"><div><b>Upper</b>Real suede and genuine leather</div><div><b>Lining</b>Black polyester mesh</div><div><b>Laces</b>Caramel waxed polyester</div><div><b>Midsole</b>White real rubber</div></div></div></div>
+</div></section>
+<section id="company"><div class="wrap"><div class="eyebrow">04 / Company information</div><h2>Registered venture</h2><p class="lead">The supplied CIPC registration certificate records Pressure Skate Park (Pty) Ltd as a private company, registered on 3 January 2023, with registration number 2023/501379/07. The certificate records its status as “In Business” on the date it was issued; this page does not represent a live CIPC status check.</p><div class="card" style="margin-top:25px"><h3>B-BBEE certificate — historical record</h3><p>The supplied CIPC-issued EME certificate records Level 1 contributor status and 100% black ownership. It was issued 9 June 2023 and expired 8 June 2024. It is shown here as historical information only, not as a current certificate or current verified status.</p></div></div></section>
+</main>
+<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">05 / Contact</div><h2>Have a project, collaboration or opportunity?</h2><p>Let’s connect and talk about what we can build.</p><p><a href="mailto:way2mchpressure@gmail.com">way2mchpressure@gmail.com</a><br><a href="tel:+27638647664">+27 63 864 7664</a></p><p style="font-size:13px">Vanderbijlpark, Gauteng, South Africa</p></div></section>
+<footer class="wrap"><span>© <span id="year">2026</span> Kabelo Tladi</span><span>Personal portfolio · Pressure</span></footer>
+</body></html>
